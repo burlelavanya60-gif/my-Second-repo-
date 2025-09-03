@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fruit Shop</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+        }
+        .fruit-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .fruit-card {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            width: 200px;
+            text-align: center;
+            padding: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .fruit-card img {
+            width: 100px;
+            height: 100px;
+        }
+        .fruit-card button {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .fruit-card button:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to the Fruit Shop</h1>
+
+    <div class="fruit-container">
+        <!-- Apple -->
+        <div class="fruit-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg" alt="Apple">
+            <h3>Apple</h3>
+            <p>Price: $1.00</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <!-- Banana -->
+        <div class="fruit-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Banana-Single.jpg" alt="Banana">
+            <h3>Banana</h3>
+            <p>Price: $0.50</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <!-- Orange -->
+        <div class="fruit-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Orange-Fruit-Pieces.jpg" alt="Orange">
+            <h3>Orange</h3>
+            <p>Price: $0.75</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <!-- Mango -->
+        <div class="fruit-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Hapus_Mango.jpg" alt="Mango">
+            <h3>Mango</h3>
+            <p>Price: $1.50</p>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+</body>
+</html>
